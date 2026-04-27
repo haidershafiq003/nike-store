@@ -1,0 +1,27 @@
+{
+  "overview": "A premium Nike Store About Page with modern brand aesthetics, bold typography, smooth scroll animations, and luxury sporty feel — featuring hero banner, product showcase, innovation section, testimonials, and animated stats.",
+  "features": [
+    "Sticky navigation with smooth scroll",
+    "Full-screen hero banner with animated entrance",
+    "About Nike two-column section",
+    "4 value proposition cards with hover effects",
+    "Featured products grid with Buy Now buttons",
+    "Innovation split section",
+    "Customer testimonials",
+    "Animated stats counter",
+    "Newsletter signup",
+    "Responsive footer with social links"
+  ],
+  "category": "showcase",
+  "tags": [
+    "nike",
+    "store",
+    "about",
+    "premium",
+    "brand",
+    "showcase",
+    "responsive",
+    "animations"
+  ],
+  "last_updated": "2026-04-27T06:16:32.557Z"
+}
